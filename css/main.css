@@ -176,4 +176,29 @@ Add the correct display in Chrome and Safari.
 */
 summary {
   display: list-item;
+}
+
+header {
+  display: flex;
+  background: rgba(224, 7, 7, 0.865);
+}
+header h1 {
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  align-items: start;
+  justify-content: left;
+  padding: 3rem;
+}
+nav a {
+  color: black;
+  font-size: large;
+}
+
+body {
+  font-family: arimo, sans-serif;
 }/*# sourceMappingURL=main.css.map */
