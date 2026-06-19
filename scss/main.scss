@@ -1,7 +1,3 @@
-body {
-  font-family: arimo, sans-serif;
-}
-
 @use "basics/normalize";
 @use "basics/reset";
 @use "basics/variables";
@@ -10,3 +6,7 @@ body {
 @use "components/footer";
 @use "components/contact";
 @use "components/main";
+
+body {
+  font-family: arimo, sans-serif;
+}
