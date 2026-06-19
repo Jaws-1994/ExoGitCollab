@@ -3,10 +3,21 @@
 .main_page {
    background-color: white;
    border: 2rem;
+   max-width: 900px;
+   margin: 60px auto;
+   padding: 30px;
 }
 
 .h2_main_page {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
   color: red;
+}
+
+.p_main_page {
+  font-size: 1,05rem;
+  font-weight: 700;
 }
 
 .contact {
@@ -15,7 +26,8 @@
     border: 2px solid black;
     padding: 1rem;
     text-decoration: none;
-    display: inline-block;
+    display: block;
+    text-align: center;
     transition: all 0.3s ease;
     border-radius: 50px;
     &:hover {
@@ -23,3 +35,9 @@
       color: black;
     }
   }
+
+.p_2 {
+  color: red;
+  font-size: 1rem;
+  font-weight: 700;
+}
