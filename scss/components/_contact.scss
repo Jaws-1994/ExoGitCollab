@@ -1,0 +1,43 @@
+.contact_form {
+  background-color: red;
+  color: white;
+  border-radius: 2rem;
+  margin: 2rem;
+  padding: 2rem;
+  display: grid;
+  max-width: 100dvh;
+  margin-inline: 3rem;
+  gap: 1rem;
+
+  label {
+    font-size: 1.3rem;
+  }
+
+  input {
+    border-radius: .5rem;
+    padding: .5rem;
+  }
+
+  textarea {
+    border-radius: .5rem;
+    padding: 2rem;
+    
+  }
+
+  button {
+    border-radius: 2rem;
+    max-width: 15rem;
+    padding: 1rem;
+    padding-inline: 3rem;
+    background-color: black;
+    color: white;
+    margin-inline: auto;
+    transition: 0.3s;
+
+    &:hover {
+      background-color: white;
+      color: black;
+      transform: scale(1.1);
+    }
+  }
+}
