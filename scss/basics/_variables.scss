@@ -1,0 +1,24 @@
+// 1. VARIABLES SASS
+
+$font: 'Arimo', serif;
+$font-size-body:      1rem;
+$font-weight-regular: 400;
+$font-weight-bold:    700;
+
+$spacing-sm:   10px;
+$spacing-md:   20px;
+$spacing-lg:   40px;
+$card-radius:  8px;
+$card-padding: 24px;
+
+// 2. VARIABLES CSS
+
+:root {
+  --color-bg-main:  #ffffff;      /* blanc pur, base propre */
+  --color-bg-card:  #f7f7f7;      /* blanc cassé / gris très léger */
+  --color-text:     #0f0f0f;      /* noir profond mais pas brutal */
+  --color-border:   #b00020;      /* rouge profond structurant */
+  --color-btn-bg:   #0f0f0f;      /* bouton noir élégant */
+  --color-btn-text: #ffffff;      /* texte blanc contrasté */
+  --color-primary:  #b00020;      /* rouge principal, impact visuel */
+}

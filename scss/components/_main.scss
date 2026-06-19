@@ -1,0 +1,21 @@
+@use "../basics/variables" as v;
+
+.main {
+   background-color: --color-bg-card;
+}
+.a {
+  &.contact {
+    color: --color-bg-main;
+    background-color: #000000;
+    border: 2px solid #000000;
+    padding: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: --color-bg-main;
+      color: #000000;
+    }
+  }
+}
