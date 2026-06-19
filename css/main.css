@@ -176,4 +176,8 @@ Add the correct display in Chrome and Safari.
 */
 summary {
   display: list-item;
+}
+
+body {
+  font-family: arimo, sans-serif;
 }/*# sourceMappingURL=main.css.map */
