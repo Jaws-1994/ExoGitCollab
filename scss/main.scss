@@ -1,0 +1,12 @@
+body {
+  font-family: arimo, sans-serif;
+}
+
+@use "basics/normalize";
+@use "basics/reset";
+@use "basics/variables";
+@use "basics/default";
+@use "components/header";
+@use "components/footer";
+@use "components/contact";
+@use "components/main";
