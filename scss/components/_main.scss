@@ -1,16 +1,16 @@
 @use "../basics/variables" as v;
 
 .main_page {
-   background-color: var(--color-bg-main);
+   background-color: white;
    border: 2rem;
 }
 
-h2 {
+.h2_main_page {
   color: red;
 }
 
 .contact {
-    color: var(--color-bg-main);
+    color: white;
     background-color: black;
     border: 2px solid black;
     padding: 1rem;
